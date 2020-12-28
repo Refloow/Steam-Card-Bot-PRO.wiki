@@ -1,0 +1,27 @@
+# Installation guide
+
+### **`Download the bot master branch by going to main page and click on code > Download ZIP`**
+
+## Prerequisites (What bot require to start)
+
+### **`NodeJS`**
+_Download and install nodejs_<br>
+
+**Windows / Mac / Linux**<br>
+**Download from https://nodejs.org/ <br>(Version recommended for most users).**
+
+### **`Text Editor`**
+
+_Download and install text editor_<br>
+
+**Windows / Mac / Linux**<br>
+**Download from https://www.sublimetext.com/3**
+
+## Essentials (What you need to run the app)
+
+**Steam Account**<br>
+**Shared Secret code** (What is ? | How to get it on IOS ? | How to get it on android ?)<br>
+**Steam Account API**: API Key can be retrieved at https://steamcommunity.com/dev/apikey
+
+## Detailed YouTube Video Tutorial
+Comming soon.
