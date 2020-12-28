@@ -32,4 +32,4 @@ _Down here are some of the useful tutorials on how Authenticator works, how to s
 
 <br>
 
-`Ones you have the codes continue with the guide` [here]()
+`Ones you have the codes continue with the guide` [here](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Rest-of-the-configuration)
