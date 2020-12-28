@@ -37,5 +37,5 @@ Comming soon.
 <br>
 <br>
 
-## `Click [here]() to procced on the next page`
+## `Click [here](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Configuration) to procced on the next page`
 
