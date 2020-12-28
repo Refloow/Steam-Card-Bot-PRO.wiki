@@ -20,6 +20,6 @@ _Use previously downloaded text editor_<br>
 _Configure account login Username and Password_
 <br>
 
-> Shared Secret and Identity Secret: [Guide]()
+> Shared Secret and Identity Secret: [Guide](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Shared-Identity-Secret-Codes-Guide)
 
 <br>
