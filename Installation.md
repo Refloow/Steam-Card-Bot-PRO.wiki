@@ -4,8 +4,6 @@
  without that bot wont work, but for real tho we push updates based on the engagement_<br>
 **Now when that's done lets start with the installation** <br> <br>  ![Leave an star on the github repo](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)<br><br>
 
-<br>
-
 ## Prerequisites (What bot require to start)
 
 <br>
