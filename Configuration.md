@@ -1,1 +1,22 @@
-.
+# Configuration guide
+
+#### **`Before this make sure that you followed steps from Installation guide`**
+
+<br>
+
+## Installing required modules
+
+### **`Extract the ZIP`**
+_Open master folder_<br>
+### **`Run Install.bat`**
+_Wait for process to complete_<br>
+
+<br>
+
+## Configuring the project
+
+### **`Open app/settings/config.js`**
+_Use previously downloaded text editor_<br>
+_Configure account login Username and Password_
+
+<br>
