@@ -21,10 +21,10 @@ _Download and install nodejs_<br>
 
 ### **`Text Editor`**
 
-_Download and install text editor_<br>
+_Download and install text editor by choice_<br>
 
 **Windows / Mac / Linux**<br>
-**Download from https://www.sublimetext.com/3**
+**Recommended: https://www.sublimetext.com/3**
 
 <br>
 
