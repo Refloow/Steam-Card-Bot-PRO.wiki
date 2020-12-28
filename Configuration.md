@@ -18,5 +18,8 @@ _Wait for process to complete_<br>
 ### **`Open app/settings/config.js`**
 _Use previously downloaded text editor_<br>
 _Configure account login Username and Password_
+<br>
+
+> Shared Secret and Identity Secret: [Guide]()
 
 <br>
