@@ -1,5 +1,6 @@
 
 #### **`Download the bot master branch by going to main page and click on code > Download ZIP`**
+![Download Image](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/img1.png?raw=true)
 
 <br>
 
