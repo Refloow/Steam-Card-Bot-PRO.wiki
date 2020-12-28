@@ -1,6 +1,7 @@
 
 #### **`Download the bot master branch by going to main page and click on code > Download ZIP`**
 
+<br>
 
 ## Prerequisites (What bot require to start)
 
