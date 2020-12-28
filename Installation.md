@@ -32,6 +32,8 @@ _Download and install text editor by choice_<br>
 **Shared Secret code** (Follow the guide we will get this later)<br>
 **Steam Account API**: API Key can be retrieved at https://steamcommunity.com/dev/apikey
 
+_While trying to get the API key make sure to be logged in steam on the account you are trying to get the API from_
+
 <br>
 
 ## Detailed YouTube Video Tutorial <br>
