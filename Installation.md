@@ -33,3 +33,9 @@ _Download and install text editor_<br>
 
 ## Detailed YouTube Video Tutorial <br>
 Comming soon.
+
+<br>
+<br>
+
+## `Click [here]() to procced on the next page`
+
