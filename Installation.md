@@ -1,4 +1,3 @@
-# Installation guide
 
 #### **`Download the bot master branch by going to main page and click on code > Download ZIP`**
 
