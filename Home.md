@@ -1,6 +1,6 @@
 # Welcome to the Steam-Card-Bot-PRO wiki!
 
-**`We put a lot of effort into whole project, leave an star its free!`**
+**`We put a lot of effort into whole project, leave an star it's free!`**
 
 ![Leave an star on the github repo](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)
 
