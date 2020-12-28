@@ -1,5 +1,13 @@
 # Welcome to the Steam-Card-Bot-PRO wiki!
 
-### This wiki goes through all the steps of setting up the bot and managing it.
+**`We put a lot of effort into whole project, leave an star its free!`**
 
-**Click [here](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Installation) to see how to set up the bot.**
+![Leave an star on the github repo](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)
+
+### This wiki goes through all the steps of setting up the bot and managing it. 
+
+<br>
+
+**Click [here](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Installation) to start the setup guide**
+
+<br>
