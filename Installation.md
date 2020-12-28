@@ -29,5 +29,7 @@ _Download and install text editor_<br>
 **Shared Secret code** (What is ? | How to get it on IOS ? | How to get it on android ?)<br>
 **Steam Account API**: API Key can be retrieved at https://steamcommunity.com/dev/apikey
 
-## Detailed YouTube Video Tutorial
+<br>
+
+## Detailed YouTube Video Tutorial <br>
 Comming soon.
