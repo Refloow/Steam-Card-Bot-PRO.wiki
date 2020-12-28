@@ -25,7 +25,7 @@ _Download and install text editor_<br>
 
 ## Essentials (What you need to run the app)
 
-**Steam Account**<br>
+**Steam Account**: Don't have one?: [create one](https://store.steampowered.com)<br>
 **Shared Secret code** (What is ? | How to get it on IOS ? | How to get it on android ?)<br>
 **Steam Account API**: API Key can be retrieved at https://steamcommunity.com/dev/apikey
 
