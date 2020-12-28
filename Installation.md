@@ -1,6 +1,6 @@
 
 #### **`Download the bot master branch by going to main page and click on code > Download ZIP`**
-![Download Image](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/img1.png?raw=true) ![Leave an star on the github repo](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)<br><br>
+![Download Image](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/img1.png?raw=true)<br> ![Leave an star on the github repo](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)<br><br>
 _Don't forget to leave an star on the repo,
  without that bot wont work, but for real tho we push updates based on the engagement_<br>
 **Now when that's done lets start with the installation**
