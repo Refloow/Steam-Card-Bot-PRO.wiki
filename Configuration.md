@@ -1,4 +1,3 @@
-# Configuration guide
 
 #### **`Before this make sure that you followed steps from Installation guide`**
 
