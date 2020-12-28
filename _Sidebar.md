@@ -1,3 +1,3 @@
 [Home]()<br>
-[Installation]()<br>
+[Installation](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Installation)<br>
 [Configuration]()<br>
