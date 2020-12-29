@@ -7,4 +7,4 @@ Manual Setup Guide:
 [Shared/Identity codes [3]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Shared-Identity-Secret-Codes-Guide)<br>
 [Rest of the Configuration [4]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Rest-of-the-configuration)<br><br>
 [Discord server](https://discord.gg/bZA7g6kE8v)<br>
-[Support the Project]()<br>
+[Support the Project](https://ko-fi.com/P5P02ONAC)<br>
