@@ -1,5 +1,5 @@
 [Home](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki)<br>
-[FAQ - (frequently asked questions)]()<br><br>
+[FAQ - (frequently asked questions)](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/FAQ---Frequently-Asked-Questions)<br><br>
 
 Manual Setup Guide:
 
