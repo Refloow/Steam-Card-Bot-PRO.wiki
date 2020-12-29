@@ -25,7 +25,7 @@ _Ones you have the codes i recommend to put back encryption on the authenticator
 **_Ones you have the codes don't share them with anyone_**<br>
 _Down here are some of the useful tutorials on how Authenticator works, how to setup an account and how to extract the codes._
 
-> Steam Desktop Authenticator [Download](https://www.youtube.com/watch?v=_CIgpku9Yow&ab_channel=TroubleChute) <br>
+> Steam Desktop Authenticator [Download](https://github.com/Jessecar96/SteamDesktopAuthenticator) <br>
 > About the Steam Desktop Authenticator [Video](https://www.youtube.com/watch?v=_CIgpku9Yow&ab_channel=TroubleChute) <br>
 > How to get (Extract) Shared Secret and Identity Secret: [Video](https://www.youtube.com/watch?v=JjdOJVSZ9Mo&ab_channel=GT2KING) [Windows]<br>
 > How to get (Extract) Shared Secret and Identity Secret: [Video](https://www.youtube.com/watch?v=23MTKlSPi7Y&ab_channel=GT2KING) [IOS]<br>
