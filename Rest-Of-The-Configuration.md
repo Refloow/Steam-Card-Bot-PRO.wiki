@@ -27,7 +27,7 @@ Each value except the last one has to have , at the end. In case of breaking tha
 
 <br>
 
-### If you have any suggestions, questions join our community discord server
+### If you have any suggestions or additional questions join our community discord server
 
 https://discord.gg/XxvjjPs
 
