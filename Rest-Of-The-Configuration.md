@@ -25,4 +25,9 @@ Each value except the last one has to have , at the end. In case of breaking tha
 ## Hey it looks like you reached the end? Everything works fine? Leave an star so we know!
 ![](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)
 
+<br>
+
+### If you have any suggestions, questions join our community discord server
+
+https://discord.gg/XxvjjPs
 
