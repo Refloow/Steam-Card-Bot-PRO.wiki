@@ -8,7 +8,10 @@
 
 <br>
 
-![](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/nodejslogo.png?raw=true)
+<img src="https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LogoNodeJS.png?raw=true" alt="NodeJS" width="236" height="144.4">
+
+<br>
+
 ### **`NodeJS`**
 _Download and install nodejs_<br>
 
