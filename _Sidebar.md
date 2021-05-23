@@ -9,7 +9,6 @@ Manual Setup Guide:
 [Rest of the Configuration [4]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Rest-of-the-configuration)<br><br>
 
 <a href="https://discord.gg/bZA7g6kE8v" target="_blank">Discord server</a> <br>
-<a href="https://ko-fi.com/P5P02ONAC" target="_blank">Support the Project</a> <br>
 
 <p align= "center">
   <a href="https://refloow.com/cdonate" target="_blank">
