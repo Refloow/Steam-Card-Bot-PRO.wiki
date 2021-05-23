@@ -10,3 +10,9 @@ Manual Setup Guide:
 
 <a href="https://discord.gg/bZA7g6kE8v" target="_blank">Discord server</a> <br>
 <a href="https://ko-fi.com/P5P02ONAC" target="_blank">Support the Project</a> <br>
+
+<p align= "center">
+  <a href="https://refloow.com/cdonate" target="_blank">
+  <img src="https://img.shields.io/badge/-CRYPTO%20Donations-red">
+  </a>
+</p>
