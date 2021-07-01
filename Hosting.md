@@ -11,7 +11,7 @@
 - You have to clean the machine to cool properly so there will be downtimes to your service.
 - You relay to your internet provider. In case of downtime, your service will be offline
 
-## 2. Using a reputable host to safely host the software 24/7 without you worrying about it
+## 2. Using a reputable host
 ### (RECOMMENDED)
 
 ### - Upsides:
