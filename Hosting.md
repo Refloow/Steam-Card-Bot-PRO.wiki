@@ -1,5 +1,9 @@
 # There is multiple ways to host the script
 
+<br>
+<br>
+<br>
+
 ## 1. Manually, on your own desktop or device such as raspberry PI
 
 ### - Upsides:
@@ -10,6 +14,9 @@
    even tho it wont use much resources
 - You have to clean the machine to cool properly so there will be downtimes to your service.
 - You relay to your internet provider. In case of downtime, your service will be offline
+
+<br>
+<br>
 
 ## 2. Using a reputable host
 ### (RECOMMENDED)
@@ -24,6 +31,9 @@
 ### - Downsides:
 - Secure as the machines of the host (Still much better then the local pc, but there is risk of data breach which host will be responsible for)
 
+<br>
+<br>
+
 ### Recommended host:
 
 1. #### **Why?**
@@ -35,10 +45,10 @@
 - Well known and reputable host
 - Plenty of tutorials on youtube on how to set up.
 
-Click on the badge or on the link below
+Click on the badge or on the link below (get special deal for using Steam Card Bot)
 
 [![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%201.svg)](https://www.digitalocean.com/?refcode=026ed9c7f762&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
 
-Digital ocean link:
+Digital ocean link (get special deal for using Steam Card Bot):
 
 https://m.do.co/c/026ed9c7f762
