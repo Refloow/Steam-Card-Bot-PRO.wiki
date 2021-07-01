@@ -26,8 +26,18 @@ Each value except the last one has to have , at the end. In case of breaking tha
 ![](https://github.com/OSL-Works/Steam-Card-Bot-PRO/blob/master/.github/guideIMGS/LeaveAnStar.png?raw=true)
 
 <br>
+<br>
+
+
+## One of the issues you can come across will be hosting the service 24/7. (We have in depth explanation in the next section of the guide)
+
+[Hosting [5]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Hosting)<br><br>
+
+For the host we recommend 
+
+[![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%201.svg)](https://www.digitalocean.com/?refcode=026ed9c7f762&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
+
 
 ### If you have any suggestions or additional questions join our community discord server
 
 https://discord.gg/XxvjjPs
-
