@@ -6,7 +6,8 @@ Manual Setup Guide:
 [Installation [1]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Installation)<br>
 [Configuration [2]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Configuration)<br>
 [Shared/Identity codes [3]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Shared-Identity-Secret-Codes-Guide)<br>
-[Rest of the Configuration [4]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Rest-of-the-configuration)<br><br>
+[Rest of the Configuration [4]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Rest-of-the-configuration)<br>
+[Hosting [5]](https://github.com/OSL-Works/Steam-Card-Bot-PRO/wiki/Hosting)<br><br>
 
 <a href="https://discord.gg/bZA7g6kE8v" target="_blank">Discord server</a> <br>
 
