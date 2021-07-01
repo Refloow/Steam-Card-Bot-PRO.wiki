@@ -45,10 +45,10 @@
 - Well known and reputable host
 - Plenty of tutorials on youtube on how to set up.
 
-Click on the badge or on the link below (get special deal for using Steam Card Bot)
+Click on the badge or on the link below to get a special deal for using our project
 
 [![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%201.svg)](https://www.digitalocean.com/?refcode=026ed9c7f762&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
 
-Digital ocean link (get special deal for using Steam Card Bot):
+Digital ocean link get a special deal for using our project
 
 https://m.do.co/c/026ed9c7f762
