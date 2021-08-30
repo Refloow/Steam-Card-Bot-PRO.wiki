@@ -40,7 +40,7 @@ _While trying to get the API key make sure to be logged in steam on the account 
 <br>
 
 ## Detailed YouTube Video Tutorial <br>
-Comming soon.
+Coming soon.
 
 <br>
 <br>
