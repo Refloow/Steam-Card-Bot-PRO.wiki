@@ -16,7 +16,9 @@
 _Download and install nodejs_<br>
 
 **Windows / Mac / Linux**<br>
-**Download from https://nodejs.org/ <br>(Version recommended for most users).**
+**Download from https://nodejs.org/ <br>(Version recommended for most users) - this can change.**
+**Stabile version for the project is v15.2.1, there might be issues with v14.**
+[node-v15.2.1-x64.msi](https://nodejs.org/dist/v15.2.1/node-v15.2.1-x64.msi)
 
 <br>
 
