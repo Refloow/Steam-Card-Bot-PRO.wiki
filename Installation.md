@@ -42,11 +42,6 @@ _Download and install text editor by choice_<br>
 _While trying to get the API key make sure to be logged in steam on the account you are trying to get the API from_
 
 <br>
-
-## Detailed YouTube Video Tutorial <br>
-Coming soon.
-
-<br>
 <br>
 
 ## `Click down to procced on the next page`
